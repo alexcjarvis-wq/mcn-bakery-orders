@@ -1,0 +1,302 @@
+{
+  "venues": [
+    {
+      "id": "parlour",
+      "name": "The Parlour",
+      "pin": "1111",
+      "isActive": true
+    },
+    {
+      "id": "gib",
+      "name": "The Gib",
+      "pin": "2222",
+      "isActive": true
+    },
+    {
+      "id": "marshall_meadows",
+      "name": "Marshall Meadows",
+      "pin": "3333",
+      "isActive": true
+    },
+    {
+      "id": "shotton_grange",
+      "name": "Shotton Grange",
+      "pin": "4444",
+      "isActive": true
+    },
+    {
+      "id": "bakery",
+      "name": "Bakery Admin",
+      "pin": "9999",
+      "isActive": true,
+      "role": "bakery"
+    }
+  ],
+  "products": [
+    {
+      "id": "p_001",
+      "name": "Sticky Toffee Pudding",
+      "description": "",
+      "category": "desserts",
+      "unit": "each",
+      "isDessert": true,
+      "isActive": true,
+      "venues": [
+        "marshall_meadows",
+        "parlour",
+        "shotton_grange"
+      ],
+      "sortOrder": 1
+    },
+    {
+      "id": "p_002",
+      "name": "Glazed Lemon Tart",
+      "description": "",
+      "category": "desserts",
+      "unit": "each",
+      "isDessert": true,
+      "isActive": true,
+      "venues": [
+        "marshall_meadows",
+        "shotton_grange"
+      ],
+      "sortOrder": 2
+    },
+    {
+      "id": "p_003",
+      "name": "Chocolate & Hazelnut Terrine",
+      "description": "",
+      "category": "desserts",
+      "unit": "each",
+      "isDessert": true,
+      "isActive": true,
+      "venues": [
+        "marshall_meadows",
+        "shotton_grange"
+      ],
+      "sortOrder": 3
+    },
+    {
+      "id": "p_004",
+      "name": "Platter of Chocolate",
+      "description": "",
+      "category": "desserts",
+      "unit": "each",
+      "isDessert": true,
+      "isActive": true,
+      "venues": [
+        "marshall_meadows",
+        "parlour",
+        "shotton_grange"
+      ],
+      "sortOrder": 4
+    },
+    {
+      "id": "p_005",
+      "name": "Raspberry Cheesecake",
+      "description": "",
+      "category": "desserts",
+      "unit": "each",
+      "isDessert": true,
+      "isActive": true,
+      "venues": [
+        "marshall_meadows",
+        "shotton_grange"
+      ],
+      "sortOrder": 5
+    },
+    {
+      "id": "p_006",
+      "name": "Selection of Local & International Cheeses",
+      "description": "",
+      "category": "desserts",
+      "unit": "each",
+      "isDessert": true,
+      "isActive": true,
+      "venues": [
+        "marshall_meadows",
+        "parlour",
+        "shotton_grange"
+      ],
+      "sortOrder": 6
+    },
+    {
+      "id": "p_007",
+      "name": "Apple Delice",
+      "description": "",
+      "category": "desserts",
+      "unit": "each",
+      "isDessert": true,
+      "isActive": true,
+      "venues": [
+        "marshall_meadows",
+        "shotton_grange"
+      ],
+      "sortOrder": 7
+    },
+    {
+      "id": "p_008",
+      "name": "Pear & Apricot Crumble",
+      "description": "",
+      "category": "desserts",
+      "unit": "each",
+      "isDessert": true,
+      "isActive": true,
+      "venues": [
+        "marshall_meadows",
+        "shotton_grange"
+      ],
+      "sortOrder": 8
+    },
+    {
+      "id": "p_009",
+      "name": "Rhubarb Cr\u00e8me Brulee",
+      "description": "",
+      "category": "desserts",
+      "unit": "each",
+      "isDessert": true,
+      "isActive": true,
+      "venues": [
+        "marshall_meadows",
+        "shotton_grange"
+      ],
+      "sortOrder": 9
+    },
+    {
+      "id": "p_010",
+      "name": "Passionfruit Cheesecake",
+      "description": "",
+      "category": "desserts",
+      "unit": "each",
+      "isDessert": true,
+      "isActive": true,
+      "venues": [
+        "marshall_meadows",
+        "parlour",
+        "shotton_grange"
+      ],
+      "sortOrder": 10
+    },
+    {
+      "id": "p_011",
+      "name": "Lemon Meringue Pie",
+      "description": "",
+      "category": "desserts",
+      "unit": "each",
+      "isDessert": true,
+      "isActive": true,
+      "venues": [
+        "marshall_meadows",
+        "parlour",
+        "shotton_grange"
+      ],
+      "sortOrder": 11
+    },
+    {
+      "id": "p_012",
+      "name": "Strawberry Delice",
+      "description": "",
+      "category": "desserts",
+      "unit": "each",
+      "isDessert": true,
+      "isActive": true,
+      "venues": [
+        "parlour"
+      ],
+      "sortOrder": 12
+    },
+    {
+      "id": "p_013",
+      "name": "Apple & Pear Crumble",
+      "description": "",
+      "category": "desserts",
+      "unit": "each",
+      "isDessert": true,
+      "isActive": true,
+      "venues": [
+        "marshall_meadows",
+        "parlour",
+        "shotton_grange"
+      ],
+      "sortOrder": 13
+    },
+    {
+      "id": "p_014",
+      "name": "Milk Chocolate Pav\u00e9",
+      "description": "",
+      "category": "desserts",
+      "unit": "each",
+      "isDessert": true,
+      "isActive": true,
+      "venues": [
+        "marshall_meadows",
+        "parlour",
+        "shotton_grange"
+      ],
+      "sortOrder": 14
+    },
+    {
+      "id": "p_015",
+      "name": "Brioche Bread & Butter Pudding",
+      "description": "",
+      "category": "desserts",
+      "unit": "each",
+      "isDessert": true,
+      "isActive": true,
+      "venues": [
+        "marshall_meadows",
+        "parlour",
+        "shotton_grange"
+      ],
+      "sortOrder": 15
+    },
+    {
+      "id": "p_016",
+      "name": "Chocolate & Hazelnut Mousse",
+      "description": "",
+      "category": "desserts",
+      "unit": "each",
+      "isDessert": true,
+      "isActive": true,
+      "venues": [
+        "gib",
+        "marshall_meadows",
+        "parlour",
+        "shotton_grange"
+      ],
+      "sortOrder": 16
+    },
+    {
+      "id": "p_017",
+      "name": "Coconut & Mango Panna Cotta",
+      "description": "",
+      "category": "desserts",
+      "unit": "each",
+      "isDessert": true,
+      "isActive": true,
+      "venues": [
+        "gib",
+        "marshall_meadows",
+        "parlour",
+        "shotton_grange"
+      ],
+      "sortOrder": 17
+    },
+    {
+      "id": "p_018",
+      "name": "Red Wine Poached Pears",
+      "description": "",
+      "category": "desserts",
+      "unit": "each",
+      "isDessert": true,
+      "isActive": true,
+      "venues": [
+        "gib",
+        "marshall_meadows",
+        "parlour",
+        "shotton_grange"
+      ],
+      "sortOrder": 18
+    }
+  ]
+}
